@@ -10,7 +10,8 @@
 | 0C      | 8C       |                         |                                                                                 |
 | 0D      | 8D       | Door                    | Buzzer door opener                                                              |
 | 0E      | 8E       | Door                    | Sliding door                                                                    |
-| 11      | 91       | Doorbell Indoor         | Apartment door, button is wired to the indoor station                           |
+| 0F      | 8F (?)   | Change door password    | [More info](https://github.com/Mat931/esp32-doorbell-bus-interface/issues/2#issuecomment-1932963630) |
+| 11      | 91       | Doorbell Indoor         | Apartment doorbell, button is wired to the indoor station                       |
 | 12      | 92       | Ping                    | Sent when the screen of the indoor station is on, probably for power management |
 | 16      | 96 (?)   | Actuator                |                                                                                 |
 | 17      | 97 (?)   | Push To Talk            |                                                                                 |
