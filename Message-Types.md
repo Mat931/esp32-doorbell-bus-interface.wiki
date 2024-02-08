@@ -15,6 +15,7 @@
 | 12      | 92       | Ping                    | Sent when the screen of the indoor station is on, probably for power management |
 | 16      | 96 (?)   | Actuator                |                                                                                 |
 | 17      | 97 (?)   | Push To Talk            |                                                                                 |
+| 1A      | 9A (?)   | SOS Call                | Calls guard unit                                                                |
 | 20      | A0       | Manual Video?           |                                                                                 |
 | 22      | A2       | Ping?                   |                                                                                 |
 | 23      | A3 (?)   | Manual Video?           |                                                                                 |
