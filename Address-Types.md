@@ -12,5 +12,5 @@ Depending on your doorbell system the device addresses can have a different leng
 | ?              | 002001         | Unknown                | Only seen as a destination address.                                             |
 | ?              | 0020FF         | Unknown                | Only seen as a destination address.                                             |
 | ?              | 00FFFF         | Unknown (Broadcast?)   | Only seen as a destination address.                                             |
-| 8001           | ?              | Actuator               | Only seen as a destination address.                                             |
+| 80XX           | ?              | Actuator               | Only seen as a destination address.                                             |
 | 900X           | ?              | Camera (?)             | Seen when synchronizing the camera list.                                        |
