@@ -3,5 +3,6 @@ This is a list of devices that were tested by other users and confirmed to be wo
 | Model number    | Model                                      | Bus connection labels | Address length (bytes) | `three_byte_address` | Tested by |
 |-----------------|--------------------------------------------|-----------------------|------------------------|----------------------|------|
 | `Busch-Jaeger 83222 U-611` | Indoor video station            | a₁, b₁                | 2                      | `false`              | [fischmal](https://github.com/Mat931/esp32-doorbell-bus-interface/issues/17#issuecomment-2931699596)|
+| `ABB M22002-W-02`  | Audio handset indoor station               | a1, b1                |                        |                      | [zeratul021](https://github.com/Mat931/esp32-doorbell-bus-interface/issues/17#issuecomment-2933075988) |
 | `ABB M2231.-.`  | 4.3" Video hands-free indoor station       | a, b                  |                        |                      | [bladecell](https://github.com/Mat931/esp32-doorbell-bus-interface/issues/12) |
 | `ABB M2234.-.`  | Basic 4.3" video hands-free indoor station | a, b                  | 3                      | `true`               | Dylan |
