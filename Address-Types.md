@@ -2,10 +2,10 @@ Depending on your doorbell system the device addresses can have a different leng
 
 | 2-byte address | 3-byte address | Device Type            | Notes                                                                           |
 |----------------|----------------|------------------------|---------------------------------------------------------------------------------|
-| 10XX           | 0001XX         | Indoor Station         | XX is the index of the indoor station in hexadecimal format. You can find the index of your station in decimal format on the back of the device, set by two dials. (X1 and X10) |
-| 20XX           | 0002XX         | Outdoor Station        | XX is the index of the outdoor station in hexadecimal format.                   |
+| 10XY           | 0001XY         | Indoor Station         | XY is the index of the indoor station. You can find it on the back of the device. `X` is set by the `X10` dial and `Y` is set by the `X1` dial. |
+| 20XY           | 0002XY         | Outdoor Station        | XY is the index of the outdoor station.                                         |
 | 3001           | 000301         | Unknown (Gateway?)     |                                                                                 |
-| 40XX           | 0004XX         | Switch actuator (Door) | XX is the index of the switch actuator in hexadecimal format.                   |
+| 40XY           | 0004XY         | Switch actuator (Door) | XY is the index of the switch actuator.                                         |
 | ?              | 000500         | Unknown (Elevator?)    |                                                                                 |
 | ?              | 000E01         | Unknown                | Only seen as a destination address.                                             |
 | ?              | 001301         | Unknown                | Only seen as a destination address.                                             |
